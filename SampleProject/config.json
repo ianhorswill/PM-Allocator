@@ -1,0 +1,9 @@
+{
+    "applicantBidFile": "Student bids.xlsx",
+    "idColumn": "NetID (used to log in to University systems)",
+    "VisualizationIDColumn": "Name",
+    "instructorBidColumn": "Bid",
+    "outputColumns": [ "Last name", "First name", "Course", "Email", "NetID (used to log in to University systems)", "7-digit Employee ID (number of the Wildcard)" ],
+    "unsuccessfulColumns": [ "Last name", "First name", "Email" ],
+    "coursesConfig": { "path":"Courses.xlsx" }
+}

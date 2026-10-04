@@ -1,0 +1,1 @@
+This is just unneeded code that comes with the .NET MAUI example project.  I haven't completely deleted it yet because I don't really understand MAUI and I want to be able to put it back if I have to.  That that seems both increasingly unlikely, and increasingly difficult as I delete other things.
