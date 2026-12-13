@@ -321,7 +321,14 @@ namespace PM_Allocator.Allocator
                 throw new Exception($"Course in row {rowNumber} is missing Name column '{CourseNameColumn}'.");
             var name = c[CourseNameColumn]!.ToString()!;
 
-            // Skip if diabled
+            // Skip no unallocated
+            if (c.ContainsKey("Count") && c["Count"].Equals(0.0))
+            {
+                //await MainPage.AddOutput($"Skipping course {name} because it's TA allocation is zero.");
+                return;
+            }
+
+            // Skip if disabled
             if (c.ContainsKey("Enabled") && c["Enabled"] is bool and false)
             {
                 await MainPage.AddOutput($"Skipping course {name} because it's marked as disabled.");
